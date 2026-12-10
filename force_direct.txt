@@ -1,6 +1,9 @@
 DOMAIN-SUFFIX,time.apple.com
 DOMAIN-SUFFIX,time-ios.apple.com
 DOMAIN-SUFFIX,time-macos.apple.com
+DOMAIN-SUFFIX,icloud.com.cn
+DOMAIN-SUFFIX,apple.com.cn
+DOMAIN-SUFFIX,ocsp.digicert.cn
 
 # 美团
 DOMAIN-KEYWORD,meituan
